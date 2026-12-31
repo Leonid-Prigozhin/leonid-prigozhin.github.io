@@ -1,0 +1,94 @@
+/* Academic homepage — a cleaned adaptation of the original Word-generated page.
+   Edit this file to change presentation; edit Page Body in Umbraco to change text. */
+html {
+    color-scheme: light;
+}
+body {
+    margin: 0;
+    background: #fff8dc;
+    color: #000;
+    font: 14pt/1.34 "Times New Roman", Times, serif;
+}
+#academic-homepage {
+    box-sizing: border-box;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 35px 35px 55px;
+    overflow-wrap: break-word;
+}
+#academic-homepage h1 {
+    margin: 0 0 6px;
+    color: #006600;
+    font-size: 36pt;
+    line-height: 1.12;
+    font-weight: bold;
+}
+.academic-portrait {
+    float: right;
+    display: block;
+    max-width: 33%;
+    height: auto;
+    margin: 0 1.5% 18px 30px;
+}
+.academic-body p {
+    margin: 0 0 7px;
+}
+.academic-body h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    line-height: 1.34;
+    margin: 24px 0 5px;
+}
+/* Research interests begin the full-width part of the page, below the portrait. */
+.academic-body h2:first-of-type {
+    clear: both;
+    padding-top: 3px;
+}
+/* The second heading leads to the presentations. The publication list is a UL. */
+.academic-body h2:nth-of-type(2) ~ p {
+    font-size: 12pt;
+    margin-bottom: 5px;
+}
+.academic-body ul {
+    margin: 7px 0 0;
+    padding-left: 45px;
+    list-style: circle;
+}
+.academic-body li {
+    padding-left: 4px;
+    margin: 0 0 2px;
+    line-height: 1.2;
+}
+.academic-body li p {
+    margin: 0;
+}
+.academic-body li p + p {
+    margin-top: 3px;
+}
+#academic-homepage a,
+#academic-homepage a:visited {
+    color: #0000ee;
+    text-decoration: underline;
+}
+#academic-homepage a:hover {
+    color: #000099;
+}
+#academic-homepage a:focus-visible {
+    outline: 2px solid #006600;
+    outline-offset: 2px;
+}
+@media (max-width: 600px) {
+    #academic-homepage {
+        padding: 20px 17px 40px;
+    }
+    #academic-homepage h1 {
+        font-size: 28pt;
+    }
+    .academic-portrait {
+        max-width: 35%;
+        margin: 0 0 12px 15px;
+    }
+    .academic-body ul {
+        padding-left: 25px;
+    }
+}
