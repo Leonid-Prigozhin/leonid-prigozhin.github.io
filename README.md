@@ -1,2 +1,2 @@
-# leonid_prigozhin.github.io
+# leonid-prigozhin.github.io
 Personal academic webpage
